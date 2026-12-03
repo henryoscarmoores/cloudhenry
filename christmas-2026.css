@@ -1,0 +1,117 @@
+﻿/* CH_XMAS_2026: festive overlay CSS. Loaded from the footer code injection. Remove the footer tag in January to switch off. */
+/* CH_XMAS_2026: a festive layer on the existing sky look.
+   Banner, falling snow, a string of baubles, trees, presents, candy canes and a garland.
+   Decorations sit at the edges and never take clicks (pointer-events: none). Additive only. */
+:root {
+  --ch-xmas-red:   #C8102E;
+  --ch-xmas-green: #1E7B4A;
+  --ch-xmas-gold:  #F5C242;
+  --ch-xmas-snow:  #FFFFFF;
+}
+.ch-xmas-bar {
+  position: relative; z-index: 50;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 12px;
+  padding: 8px 52px;
+  background: repeating-linear-gradient(-45deg, var(--ch-xmas-red) 0 12px, #FFFFFF 12px 24px);
+  box-shadow: 0 3px 12px rgba(14,53,80,.25);
+  border-bottom: 3px solid var(--ch-xmas-green);
+  color: var(--ch-xmas-snow);
+  font: 600 14px/1.3 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  text-align: center;
+}
+.ch-xmas-bar .ch-xmas-pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--ch-xmas-green); color: #fff;
+  padding: 5px 16px; border-radius: 999px;
+  border: 2px solid var(--ch-xmas-gold);
+  box-shadow: 0 2px 6px rgba(14,53,80,.35);
+}
+.ch-xmas-bar .ch-xmas-msg { font-weight: 800; letter-spacing: .2px; white-space: nowrap; }
+.ch-xmas-bar .ch-xmas-flake { display: inline-flex; width: 14px; height: 14px; color: var(--ch-xmas-gold); }
+.ch-xmas-bar .ch-xmas-flake svg { width: 100%; height: 100%; display: block; }
+.ch-xmas-bar .ch-xmas-cta {
+  display: inline-block; background: var(--ch-xmas-gold); color: #7A0A1C;
+  padding: 5px 12px; border-radius: 999px; text-decoration: none;
+  font-weight: 800; font-size: 13px; line-height: 1.2; box-shadow: 0 1px 0 rgba(0,0,0,.15);
+}
+.ch-xmas-bar .ch-xmas-cta:hover { filter: brightness(1.05); }
+.ch-xmas-bar .ch-xmas-cta:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.ch-xmas-bar button {
+  position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+  background: rgba(14,53,80,.7); border: 0; border-radius: 50%; width: 26px; height: 26px;
+  color: #fff; font-size: 18px; line-height: 26px; padding: 0; text-align: center; cursor: pointer;
+}
+.ch-xmas-bar button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+/* Falling snow */
+.ch-xmas-snow { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 40; }
+.ch-xmas-snow i {
+  position: absolute; top: -12px; display: block; border-radius: 50%;
+  background: var(--ch-xmas-snow); opacity: .85;
+  animation-name: ch-xmas-fall; animation-timing-function: linear; animation-iteration-count: infinite;
+}
+@keyframes ch-xmas-fall {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(var(--ch-drift, 20px), 105vh, 0); }
+}
+
+/* String of baubles hanging from the top edge */
+.ch-xmas-baubles { position: fixed; top: 0; left: 0; right: 0; height: 40px; pointer-events: none; z-index: 41; }
+.ch-xmas-baubles .ch-xmas-string { position: absolute; top: 0; width: 1px; background: rgba(14,53,80,.35); }
+.ch-xmas-baubles .ch-xmas-bauble {
+  position: absolute; width: 13px; height: 13px; border-radius: 50%;
+  box-shadow: 0 1px 2px rgba(14,53,80,.25);
+  transform-origin: 50% -20px;
+  animation: ch-xmas-sway 4.5s ease-in-out infinite alternate;
+}
+.ch-xmas-baubles .ch-xmas-bauble::after {
+  content: ""; position: absolute; top: 2px; left: 3px; width: 4px; height: 4px;
+  border-radius: 50%; background: rgba(255,255,255,.7);
+}
+@keyframes ch-xmas-sway { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+
+/* Garland along the bottom edge */
+.ch-xmas-garland {
+  position: fixed; left: 0; right: 0; bottom: 0; height: 16px;
+  pointer-events: none; z-index: 38;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='16' viewBox='0 0 80 16'%3E%3Cpath d='M0 4 Q10 14 20 4 T40 4 T60 4 T80 4' fill='none' stroke='%231E7B4A' stroke-width='3'/%3E%3Ccircle cx='10' cy='10' r='2.6' fill='%23C8102E'/%3E%3Ccircle cx='30' cy='10' r='2.6' fill='%23F5C242'/%3E%3Ccircle cx='50' cy='10' r='2.6' fill='%23C8102E'/%3E%3Ccircle cx='70' cy='10' r='2.6' fill='%23F5C242'/%3E%3C/svg%3E") repeat-x left bottom / 80px 16px;
+}
+
+/* Trees, presents and candy canes: edge decorations, never over the content */
+.ch-xmas-deco { position: fixed; pointer-events: none; z-index: 39; }
+.ch-xmas-deco svg { display: block; width: 100%; height: auto; }
+.ch-xmas-deco.tree-l  { left: 6px;   bottom: 12px; width: 74px; }
+.ch-xmas-deco.tree-r  { right: 6px;  bottom: 12px; width: 92px; }
+.ch-xmas-deco.tree-m  { left: 26%;   bottom: 12px; width: 40px; }
+.ch-xmas-deco.gift-1  { left: 92px;  bottom: 12px; width: 34px; }
+.ch-xmas-deco.gift-2  { left: 130px; bottom: 12px; width: 26px; }
+.ch-xmas-deco.gift-3  { right: 106px; bottom: 12px; width: 30px; }
+.ch-xmas-deco.cane-l  { left: 4px;   top: 58px; width: 16px; }
+.ch-xmas-deco.cane-r  { right: 4px;  top: 58px; width: 16px; }
+
+/* Phones: keep the corners, the middle trees and one present; drop the rest */
+@media (max-width: 600px) {
+  .ch-xmas-deco.tree-l  { width: 46px; left: 4px; bottom: 10px; }
+  .ch-xmas-deco.tree-r  { width: 52px; right: 4px; bottom: 10px; }
+  .ch-xmas-deco.tree-m,
+  .ch-xmas-deco.tree-m2,
+  .ch-xmas-deco.gift-2,
+  .ch-xmas-deco.gift-3,
+  .ch-xmas-deco.cane-l,
+  .ch-xmas-deco.cane-r { display: none; }
+  .ch-xmas-deco.gift-1 { left: 58px; bottom: 10px; width: 22px; }
+  .ch-xmas-garland { height: 12px; background-size: 60px 12px; }
+  .ch-xmas-bar { font-size: 13px; padding: 8px 44px 8px 10px; gap: 6px 8px; }
+  .ch-xmas-bar .ch-xmas-pill { padding: 4px 12px; }
+  .ch-xmas-bar .ch-xmas-flake { display: none; }
+  .ch-xmas-bar .ch-xmas-cta { font-size: 12px; padding: 4px 10px; }
+}
+
+.ch-join-cta, .chmh-btn.y {
+  box-shadow: 0 0 0 2px var(--ch-xmas-red), 0 0 0 4px var(--ch-xmas-green) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ch-xmas-snow { display: none; }
+  .ch-xmas-baubles .ch-xmas-bauble { animation: none; }
+}
+
