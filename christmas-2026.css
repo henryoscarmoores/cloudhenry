@@ -70,13 +70,6 @@
 }
 @keyframes ch-xmas-sway { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
 
-/* Garland along the bottom edge */
-.ch-xmas-garland {
-  position: fixed; left: 0; right: 0; bottom: 0; height: 16px;
-  pointer-events: none; z-index: 38;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='16' viewBox='0 0 80 16'%3E%3Cpath d='M0 4 Q10 14 20 4 T40 4 T60 4 T80 4' fill='none' stroke='%231E7B4A' stroke-width='3'/%3E%3Ccircle cx='10' cy='10' r='2.6' fill='%23C8102E'/%3E%3Ccircle cx='30' cy='10' r='2.6' fill='%23F5C242'/%3E%3Ccircle cx='50' cy='10' r='2.6' fill='%23C8102E'/%3E%3Ccircle cx='70' cy='10' r='2.6' fill='%23F5C242'/%3E%3C/svg%3E") repeat-x left bottom / 80px 16px;
-}
-
 /* Trees, presents and candy canes: edge decorations, never over the content */
 .ch-xmas-deco { position: fixed; pointer-events: none; z-index: 39; }
 .ch-xmas-deco svg { display: block; width: 100%; height: auto; }
@@ -100,7 +93,6 @@
   .ch-xmas-deco.cane-l,
   .ch-xmas-deco.cane-r { display: none; }
   .ch-xmas-deco.gift-1 { left: 58px; bottom: 10px; width: 22px; }
-  .ch-xmas-garland { height: 12px; background-size: 60px 12px; }
   .ch-xmas-bar { font-size: 13px; padding: 8px 44px 8px 10px; gap: 6px 8px; }
   .ch-xmas-bar .ch-xmas-pill { padding: 4px 12px; }
   .ch-xmas-bar .ch-xmas-flake { display: none; }

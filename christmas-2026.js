@@ -49,11 +49,6 @@
     }
     document.body.appendChild(baubles);
 
-    // Garland along the bottom
-    var garland = document.createElement("div");
-    garland.className = "ch-xmas-garland";
-    garland.setAttribute("aria-hidden", "true");
-    document.body.appendChild(garland);
 
     var TREE = '<svg viewBox="0 0 60 84" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">' +
       '<polygon points="30,2 37,14 33,14 45,30 40,30 53,50 7,50 20,30 15,30 27,14 23,14" fill="#1E7B4A"/>' +
