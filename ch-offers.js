@@ -125,7 +125,7 @@
     var hs = document.querySelectorAll("h2");
     for (var j = 0; j < hs.length; j++) {
       if (/One good fare pays for the year/i.test(hs[j].textContent)) {
-        hs[j].textContent = "\u00a320 for the year. One good fare covers it many times over.";
+        hs[j].textContent = "\u00a318 for the year. One good fare covers it many times over.";
         break;
       }
     }
