@@ -1635,8 +1635,8 @@
             t.id = "chfsTease";
             t.className = "chfs-tease";
             t.innerHTML = "<strong>These fares are real, and they go fast.</strong>" +
-              "<span>Look at any route you like. Members get the price and go straight through to book. &pound;20 for the year or &pound;3.99 a month.</span>" +
-              "<a class=\"chfs-tease-cta\" href=\"#/portal/signup\">Join for &pound;20</a>";
+              "<span>Look at any route you like. Members get the price and go straight through to book. &pound;18 for the year or &pound;3.99 a month.</span>" +
+              "<a class=\"chfs-tease-cta\" href=\"#/portal/signup\">Join for &pound;18</a>";
             note.parentNode.insertBefore(t, note);
           }
         }
