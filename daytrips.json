@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-04T23:47:16Z",
+    "generated":  "2026-12-05T16:57:39Z",
     "currency":  "GBP",
     "minGround":  5,
     "origins":  [
@@ -24,7 +24,7 @@
                     "SNN",
                     "NOC"
                 ],
-    "count":  32,
+    "count":  37,
     "trips":  [
                   {
                       "origin":  "DUB",
@@ -83,12 +83,28 @@
                       "out":  "05:20",
                       "back":  "20:20",
                       "ground":  12.8,
-                      "price":  84,
+                      "price":  86,
                       "airline":  "FR",
                       "flightOut":  "5418",
                       "minsOut":  135,
                       "minsBack":  140,
-                      "link":  "/search/DUB1804BER18041?t=FR18080292001808040900000135DUBBER18080868001808091600000140BERDUB_bc7e59172ac79a81e09f37c49f37fec1_9087\u0026search_date=02122026\u0026expected_price_uuid=01a2390e-7863-8031-2110-2c40298d4dec\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=lDG1wKoSSq67s5ZwfLX5-A\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=84"
+                      "link":  "/search/DUB1804BER18041?t=FR18080292001808040900000135DUBBER18080868001808091600000140BERDUB_bc7e59172ac79a81e09f37c49f37fec1_9299\u0026search_date=05122026\u0026expected_price_uuid=01a245f1-70aa-8030-2067-19d0e350225a\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=lDG1wKoSSq67s5ZwfLX5-A\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=86"
+                  },
+                  {
+                      "origin":  "LTN",
+                      "destination":  "KRK",
+                      "city":  "Kraków",
+                      "country":  "Poland",
+                      "date":  "2026-12-07",
+                      "out":  "06:20",
+                      "back":  "21:20",
+                      "ground":  12.6,
+                      "price":  122,
+                      "airline":  "FR",
+                      "flightOut":  "2351",
+                      "minsOut":  145,
+                      "minsBack":  155,
+                      "link":  "/search/LTN0712KRK07121?t=FR17966244001796636700000145LTNKRK17966820001796687700000155KRKLTN_c3008ea08266496628e6ff19560931af_13212\u0026search_date=05122026\u0026expected_price_uuid=01a245be-c7bd-8031-23cc-3803f4d10959\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=10FaBxLrieuB2IvC66NkQg\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=122"
                   },
                   {
                       "origin":  "STN",
@@ -105,22 +121,6 @@
                       "minsOut":  80,
                       "minsBack":  80,
                       "link":  "/search/STN1512DUB15121?t=FR17973189001797323700000080STNDUB17973669001797371700000080DUBSTN_d089721631a1ac06e7925b58f2d3445d_5617\u0026search_date=02122026\u0026expected_price_uuid=01a23823-ddb7-8040-a83f-12e734de7e1a\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=5d4U_IJ2Mr-P3_ibOTJ-lw\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=52"
-                  },
-                  {
-                      "origin":  "DUB",
-                      "destination":  "MAD",
-                      "city":  "Madrid",
-                      "country":  "Spain",
-                      "date":  "2027-01-15",
-                      "out":  "05:55",
-                      "back":  "20:15",
-                      "ground":  11.8,
-                      "price":  68,
-                      "airline":  "FR",
-                      "flightOut":  "495",
-                      "minsOut":  155,
-                      "minsBack":  165,
-                      "link":  "/search/DUB1501MAD15011?t=FR17999925001800005400000155DUBMAD18000477001800054000000165MADDUB_77e246f4ab686675f21726d22ec568e9_7262\u0026search_date=27112026\u0026expected_price_uuid=01a21f5f-fc34-8030-20f6-df0f7906b039\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=PpNse67zm28HDUECxdo9vQ\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=68"
                   },
                   {
                       "origin":  "STN",
@@ -195,12 +195,12 @@
                       "out":  "09:25",
                       "back":  "21:25",
                       "ground":  10.2,
-                      "price":  56,
+                      "price":  54,
                       "airline":  "FR",
                       "flightOut":  "1967",
                       "minsOut":  110,
                       "minsBack":  105,
-                      "link":  "/search/LTN0602LYS06021?t=FR18019059001801916100000110LTNGNB18019527001801955400000105LYSLTN_b5266c13f5a96157a65e692ae85155c3_6011\u0026search_date=02122026\u0026expected_price_uuid=01a238d9-d4a0-8030-6e1d-067866b9363b\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=yWTcKeq1cclNm878-5uz2g\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=56"
+                      "link":  "/search/LTN0602LYS06021?t=FR18019059001801916100000110LTNGNB18019527001801955400000105LYSLTN_b5266c13f5a96157a65e692ae85155c3_5808\u0026search_date=05122026\u0026expected_price_uuid=01a2459d-eb58-8030-a41e-b37e021f7564\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=yWTcKeq1cclNm878-5uz2g\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=54"
                   },
                   {
                       "origin":  "ORK",
@@ -211,12 +211,12 @@
                       "out":  "07:55",
                       "back":  "19:25",
                       "ground":  10.1,
-                      "price":  38,
+                      "price":  39,
                       "airline":  "FR",
                       "flightOut":  "908",
                       "minsOut":  85,
                       "minsBack":  80,
-                      "link":  "/search/ORK0802LON08021?t=FR18020733001802078400000085ORKSTN18021147001802119500000080LTNORK_008ff1b5a1abc46b4eff9f3adc759791_4146\u0026search_date=04122026\u0026expected_price_uuid=01a24175-16ae-8031-2b0c-52f9990d86e7\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=bjV7veHoRXQkXmoZwSq4zg\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=38"
+                      "link":  "/search/ORK0802LON08021?t=FR18020733001802078400000085ORKSTN18021147001802119500000080LTNORK_008ff1b5a1abc46b4eff9f3adc759791_4175\u0026search_date=05122026\u0026expected_price_uuid=01a24678-f839-8031-2e96-32dca896b5b3\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=bjV7veHoRXQkXmoZwSq4zg\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=39"
                   },
                   {
                       "origin":  "STN",
@@ -268,6 +268,22 @@
                   },
                   {
                       "origin":  "STN",
+                      "destination":  "BUD",
+                      "city":  "Budapest",
+                      "country":  "Hungary",
+                      "date":  "2026-12-09",
+                      "out":  "08:20",
+                      "back":  "19:45",
+                      "ground":  9,
+                      "price":  99,
+                      "airline":  "FR",
+                      "flightOut":  "1658",
+                      "minsOut":  145,
+                      "minsBack":  155,
+                      "link":  "/search/STN0912BUD09121?t=FR17968044001796816700000145STNBUD17968491001796854800000155BUDSTN_3cf271f4a81806963fd31d8b90f0f0f2_10752\u0026search_date=05122026\u0026expected_price_uuid=01a24499-3186-8030-6a0f-516bc421a6e7\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=qQRpF4JYFp-dzpNk-xm84g\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=99"
+                  },
+                  {
+                      "origin":  "STN",
                       "destination":  "RIX",
                       "city":  "Riga",
                       "country":  "Latvia",
@@ -275,12 +291,28 @@
                       "out":  "08:50",
                       "back":  "20:00",
                       "ground":  8.6,
-                      "price":  181,
+                      "price":  153,
                       "airline":  "FR",
                       "flightOut":  "1137",
                       "minsOut":  155,
                       "minsBack":  170,
-                      "link":  "/search/STN1312RIX13121?t=FR17971518001797168300000155STNRIX17971992001797202200000170RIXSTN_64facc07fac024feebb4f415d82be723_19526\u0026search_date=28112026\u0026expected_price_uuid=01a22179-495f-8031-6846-49c82ded718c\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=m5TGZmeR4zoGobZy1AKkmQ\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=181"
+                      "link":  "/search/STN1312RIX13121?t=FR17971518001797168300000155STNRIX17971992001797202200000170RIXSTN_64facc07fac024feebb4f415d82be723_16453\u0026search_date=02122026\u0026expected_price_uuid=01a2349f-24e8-8031-2aee-41fbc6ac6d33\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=m5TGZmeR4zoGobZy1AKkmQ\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=153"
+                  },
+                  {
+                      "origin":  "DUB",
+                      "destination":  "LON",
+                      "city":  "London",
+                      "country":  "England",
+                      "date":  "2027-01-07",
+                      "out":  "07:00",
+                      "back":  "16:55",
+                      "ground":  8.5,
+                      "price":  29,
+                      "airline":  "FR",
+                      "flightOut":  "114",
+                      "minsOut":  85,
+                      "minsBack":  80,
+                      "link":  "/search/DUB0701LON07011?t=FR17993052001799310300000085DUBLGW17993409001799345700000080STNDUB_36d648e6b44b170a1d5b50abeb38e660_3124\u0026search_date=05122026\u0026expected_price_uuid=01a246ee-7da2-8030-e835-b1819615b4d5\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=u-a1ub2eMMXctaeASgAWaQ\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=29"
                   },
                   {
                       "origin":  "DUB",
@@ -299,6 +331,38 @@
                       "link":  "/search/DUB0101EDI01011?t=FR17987829001798786800000065DUBEDI17988168001798820700000065EDIDUB_353f6040ca89d0dab4aa429ad9ed2c8d_5044\u0026search_date=29112026\u0026expected_price_uuid=01a22726-227a-8040-2c47-7e669da26c7f\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=5yyM1kXp2glKGPH9RgpcMA\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=47"
                   },
                   {
+                      "origin":  "LGW",
+                      "destination":  "KRK",
+                      "city":  "Kraków",
+                      "country":  "Poland",
+                      "date":  "2026-12-07",
+                      "out":  "08:25",
+                      "back":  "19:00",
+                      "ground":  8.2,
+                      "price":  211,
+                      "airline":  "W6",
+                      "flightOut":  "2008",
+                      "minsOut":  145,
+                      "minsBack":  165,
+                      "link":  "/search/LGW0712KRK07121?t=U217966319001796644200000145LGWKRK17966736001796679900000165KRKLGW_aeb4934a9c2e175cb755c9f390a1fba5_22810\u0026search_date=05122026\u0026expected_price_uuid=01a245be-c7bd-8031-23cc-3803f4d10959\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=3m9B3igVxNvDL66A5U83CA\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=211"
+                  },
+                  {
+                      "origin":  "STN",
+                      "destination":  "BER",
+                      "city":  "Berlin",
+                      "country":  "Germany",
+                      "date":  "2027-01-24",
+                      "out":  "06:10",
+                      "back":  "15:45",
+                      "ground":  7.8,
+                      "price":  94,
+                      "airline":  "FR",
+                      "flightOut":  "147",
+                      "minsOut":  105,
+                      "minsBack":  110,
+                      "link":  "/search/STN2401BER24011?t=FR18007710001800780900000105STNBER18008091001800812100000110BERSTN_f4d9cdb77cc355684bbf01b0082ba255_10160\u0026search_date=05122026\u0026expected_price_uuid=01a2467e-2555-8030-263e-9b71d27275e5\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=DG2etnSSl817Ki_hBIkL_A\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=94"
+                  },
+                  {
                       "origin":  "LTN",
                       "destination":  "DUB",
                       "city":  "Dublin",
@@ -313,6 +377,22 @@
                       "minsOut":  80,
                       "minsBack":  75,
                       "link":  "/search/LTN0812DUB08121?t=FR17967159001796720700000080LTNDUB17967483001796752800000075DUBLTN_d2afac1873c7123f4ffe6afc4ab32c6d_5649\u0026search_date=30112026\u0026expected_price_uuid=01a22e13-4736-8040-6aae-5df96be8c4e2\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=a2w6dobsIWpeI8eHOhGyFQ\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=53"
+                  },
+                  {
+                      "origin":  "STN",
+                      "destination":  "WAW",
+                      "city":  "Warsaw",
+                      "country":  "Poland",
+                      "date":  "2027-01-11",
+                      "out":  "11:25",
+                      "back":  "21:10",
+                      "ground":  7.5,
+                      "price":  48,
+                      "airline":  "FR",
+                      "flightOut":  "1834",
+                      "minsOut":  135,
+                      "minsBack":  150,
+                      "link":  "/search/STN1101WAW11011?t=FR17996667001799678400000135STNWMI17997054001799710800000150WMISTN_15beb85115495a6dc097ff118ca5e7b6_5213\u0026search_date=05122026\u0026expected_price_uuid=01a244e4-1842-8030-679f-c5360e727622\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=XcY_LMnJo-qQ5VPVn3V3Dw\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=48"
                   },
                   {
                       "origin":  "LGW",
@@ -345,6 +425,22 @@
                       "minsOut":  145,
                       "minsBack":  155,
                       "link":  "/search/LTN3112KRK31121?t=FR17987097001798722000000145LTNKRK17987475001798753200000155KRKLTN_520bc974d31aa4f0a01be52717640937_15215\u0026search_date=29112026\u0026expected_price_uuid=01a22942-a174-8030-ec11-8c8931b9f7ac\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=6yAn8lLHQ6ct5VJ1BvM16Q\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=141"
+                  },
+                  {
+                      "origin":  "STN",
+                      "destination":  "SZG",
+                      "city":  "Salzburg",
+                      "country":  "Austria",
+                      "date":  "2026-12-18",
+                      "out":  "06:05",
+                      "back":  "15:05",
+                      "ground":  7.1,
+                      "price":  150,
+                      "airline":  "FR",
+                      "flightOut":  "304",
+                      "minsOut":  115,
+                      "minsBack":  115,
+                      "link":  "/search/STN1812SZG18121?t=FR17975739001797584400000115STNSZG17976099001797613200000115SZGSTN_0ff5537484eeb7a47066214218c91a40_16251\u0026search_date=05122026\u0026expected_price_uuid=01a244b0-e8ef-8030-60f7-5967b208411e\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=fYWc0rpfu9HhY_WqJguQUg\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=150"
                   },
                   {
                       "origin":  "LGW",
@@ -393,22 +489,6 @@
                       "minsOut":  80,
                       "minsBack":  85,
                       "link":  "/search/STN0901EDI09011?t=FR17994852001799490000000080STNEDI17995140001799519100000085EDISTN_883c859f65b52a0946c97c39d4b2fbf0_3819\u0026search_date=04122026\u0026expected_price_uuid=01a2409f-10dd-8031-2eca-5b0226370b88\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=lj9QY6p3QUbKXYVpFNi6bg\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=35"
-                  },
-                  {
-                      "origin":  "STN",
-                      "destination":  "PRG",
-                      "city":  "Prague",
-                      "country":  "Czechia",
-                      "date":  "2026-12-09",
-                      "out":  "11:25",
-                      "back":  "20:00",
-                      "ground":  6.7,
-                      "price":  145,
-                      "airline":  "FR",
-                      "flightOut":  "1013",
-                      "minsOut":  115,
-                      "minsBack":  120,
-                      "link":  "/search/STN0912PRG09121?t=FR17968155001796826000000115STNPRG17968500001796853600000120PRGSTN_b9c356d79dc3f03b7bf43dcd6edadd7c_15625\u0026search_date=04122026\u0026expected_price_uuid=01a2405c-dcf0-8040-a2a5-21b5612b6aef\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=boEuSsDXfZWtp3fuEIpxjw\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=145"
                   },
                   {
                       "origin":  "STN",
@@ -476,22 +556,6 @@
                   },
                   {
                       "origin":  "STN",
-                      "destination":  "BCN",
-                      "city":  "Barcelona",
-                      "country":  "Spain",
-                      "date":  "2027-01-11",
-                      "out":  "09:20",
-                      "back":  "17:05",
-                      "ground":  5.6,
-                      "price":  64,
-                      "airline":  "FR",
-                      "flightOut":  "8230",
-                      "minsOut":  130,
-                      "minsBack":  145,
-                      "link":  "/search/STN1101BCN11011?t=FR17996592001799670600000130STNBCN17996907001799695800000145BCNSTN_f93ac3ce67d4341e7f7f665f6bd285b2_6860\u0026search_date=03122026\u0026expected_price_uuid=01a23a93-63e5-8030-a8e8-76ba958a3685\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=DdXHxlOQ-f3emC5AGKGdMw\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=64"
-                  },
-                  {
-                      "origin":  "STN",
                       "destination":  "DUB",
                       "city":  "Dublin",
                       "country":  "Ireland",
@@ -521,6 +585,22 @@
                       "minsOut":  75,
                       "minsBack":  80,
                       "link":  "/search/DUB2612LON26121?t=FR17982966001798301100000075DUBLTN17983206001798325400000080LGWDUB_8ed8cfdf1455ccaeb330ae41764dbdbf_4746\u0026search_date=03122026\u0026expected_price_uuid=01a23e47-4682-8040-2a2a-c8745f43ee42\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=TMSgfHosR6zA2FUAZAOCgQ\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=44"
+                  },
+                  {
+                      "origin":  "STN",
+                      "destination":  "KRK",
+                      "city":  "Kraków",
+                      "country":  "Poland",
+                      "date":  "2026-12-07",
+                      "out":  "05:55",
+                      "back":  "13:30",
+                      "ground":  5.2,
+                      "price":  62,
+                      "airline":  "FR",
+                      "flightOut":  "2432",
+                      "minsOut":  140,
+                      "minsBack":  150,
+                      "link":  "/search/STN0712KRK07121?t=FR17966229001796634900000140STNKRK17966538001796659200000150KRKSTN_65537cd5afb7d5f3919bd857649cfd8c_6714\u0026search_date=05122026\u0026expected_price_uuid=01a245be-c7bd-8031-23cc-3803f4d10959\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=UOVPykDReGFPBOBmbJPVqg\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=62"
                   },
                   {
                       "origin":  "STN",
