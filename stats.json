@@ -1,5 +1,5 @@
 ﻿{
-    "updated":  "2026-12-13T23:32:33Z",
+    "updated":  "2026-12-16T04:33:33Z",
     "days":  [
                  {
                      "date":  "2026-09-05",
@@ -2131,6 +2131,28 @@
                      "trialing":  0,
                      "new_24h":  0,
                      "new_7d":  2,
+                     "via_homepage":  2506,
+                     "via_airport_page":  195,
+                     "no_airport":  14,
+                     "sources":  {
+                                     "instagram":  361,
+                                     "google":  321,
+                                     "facebook":  1215,
+                                     "chatgptcom":  1,
+                                     "snapchat":  1,
+                                     "other":  3,
+                                     "ig":  86
+                                 }
+                 },
+                 {
+                     "date":  "2026-12-16",
+                     "total":  2809,
+                     "free":  2646,
+                     "paid":  161,
+                     "comped":  2,
+                     "trialing":  0,
+                     "new_24h":  0,
+                     "new_7d":  3,
                      "via_homepage":  2506,
                      "via_airport_page":  195,
                      "no_airport":  14,
