@@ -1,5 +1,5 @@
 ﻿{
-    "updated":  "2026-12-19T01:19:48Z",
+    "updated":  "2026-12-19T13:39:27Z",
     "days":  [
                  {
                      "date":  "2026-09-05",
@@ -2212,12 +2212,12 @@
                  },
                  {
                      "date":  "2026-12-19",
-                     "total":  2809,
+                     "total":  2810,
                      "free":  2648,
-                     "paid":  159,
+                     "paid":  160,
                      "comped":  2,
                      "trialing":  0,
-                     "new_24h":  0,
+                     "new_24h":  1,
                      "new_7d":  2,
                      "via_homepage":  2506,
                      "via_airport_page":  195,
