@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-20T14:27:34Z",
+    "generated":  "2026-12-20T19:51:29Z",
     "currency":  "GBP",
     "minGround":  5,
     "origins":  [
@@ -83,12 +83,12 @@
                       "out":  "05:20",
                       "back":  "20:20",
                       "ground":  12.8,
-                      "price":  90,
+                      "price":  84,
                       "airline":  "FR",
                       "flightOut":  "5418",
                       "minsOut":  135,
                       "minsBack":  140,
-                      "link":  "/search/DUB1804BER18041?t=FR18080292001808040900000135DUBBER18080868001808091600000140BERDUB_bc7e59172ac79a81e09f37c49f37fec1_9594\u0026search_date=19122026\u0026expected_price_uuid=01a28f56-e21a-8030-262a-e5352efcda5a\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=lDG1wKoSSq67s5ZwfLX5-A\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=90"
+                      "link":  "/search/DUB1804BER18041?t=FR18080292001808040900000135DUBBER18080868001808091600000140BERDUB_bc7e59172ac79a81e09f37c49f37fec1_8999\u0026search_date=20122026\u0026expected_price_uuid=01a2947e-8f8b-8030-e983-0d91c950105d\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=lDG1wKoSSq67s5ZwfLX5-A\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=84"
                   },
                   {
                       "origin":  "SNN",
