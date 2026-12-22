@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-22T02:58:56Z",
+    "generated":  "2026-12-22T16:02:14Z",
     "currency":  "GBP",
     "minGround":  5,
     "origins":  [
@@ -24,7 +24,7 @@
                     "SNN",
                     "NOC"
                 ],
-    "count":  33,
+    "count":  32,
     "trips":  [
                   {
                       "origin":  "DUB",
@@ -216,7 +216,7 @@
                       "flightOut":  "908",
                       "minsOut":  85,
                       "minsBack":  80,
-                      "link":  "/search/ORK0802LON08021?t=FR18020733001802078400000085ORKSTN18021147001802119500000080LTNORK_008ff1b5a1abc46b4eff9f3adc759791_3092\u0026search_date=21122026\u0026expected_price_uuid=01a2987f-92e8-8031-674a-084a9381f729\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=bjV7veHoRXQkXmoZwSq4zg\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=29"
+                      "link":  "/search/ORK0802LON08021?t=FR18020733001802078400000085ORKSTN18021147001802119500000080LTNORK_008ff1b5a1abc46b4eff9f3adc759791_3072\u0026search_date=22122026\u0026expected_price_uuid=01a29d23-3c1c-8031-2e14-5b6363559869\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=bjV7veHoRXQkXmoZwSq4zg\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=29"
                   },
                   {
                       "origin":  "STN",
@@ -251,6 +251,22 @@
                       "link":  "/search/LTN2701DUB27011?t=FR18010350001801039800000080LTNDUB18010755001801080000000075DUBLTN_1a116f8a686b3ba8451e72c79b86814f_3142\u0026search_date=19122026\u0026expected_price_uuid=01a28fd2-1faf-8031-2210-a866f0bd3d2e\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=71WLUyH8Sntw_pm47jTnkg\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=30"
                   },
                   {
+                      "origin":  "DUB",
+                      "destination":  "EDI",
+                      "city":  "Edinburgh",
+                      "country":  "Scotland",
+                      "date":  "2027-01-16",
+                      "out":  "07:30",
+                      "back":  "17:55",
+                      "ground":  9.3,
+                      "price":  33,
+                      "airline":  "FR",
+                      "flightOut":  "812",
+                      "minsOut":  65,
+                      "minsBack":  65,
+                      "link":  "/search/DUB1601EDI16011?t=FR18000846001800088500000065DUBEDI18001221001800126000000065EDIDUB_28bd8e070b7389d0b9d1d063a64b44df_3538\u0026search_date=22122026\u0026expected_price_uuid=01a29c52-da57-8040-6854-9deaf5fdd26f\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=ooIb9WaomxF6661giB0Q-w\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=33"
+                  },
+                  {
                       "origin":  "SNN",
                       "destination":  "LON",
                       "city":  "London",
@@ -259,12 +275,28 @@
                       "out":  "10:25",
                       "back":  "21:05",
                       "ground":  9.2,
-                      "price":  49,
+                      "price":  48,
                       "airline":  "FR",
                       "flightOut":  "108",
                       "minsOut":  90,
                       "minsBack":  90,
-                      "link":  "/search/SNN1202LON12021?t=FR18024279001802433300000090SNNSTN18024663001802471700000090STNSNN_2605a63d350d1b0541296cb2b56d7613_5218\u0026search_date=21122026\u0026expected_price_uuid=01a29aed-7fbf-8030-6871-6685c6ca01be\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=puEtsQbXYM61ASrJ4-YuvQ\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=49"
+                      "link":  "/search/SNN1202LON12021?t=FR18024279001802433300000090SNNSTN18024663001802471700000090STNSNN_2605a63d350d1b0541296cb2b56d7613_5040\u0026search_date=22122026\u0026expected_price_uuid=01a29d83-dd93-8030-add9-c3ca89978b69\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=puEtsQbXYM61ASrJ4-YuvQ\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=48"
+                  },
+                  {
+                      "origin":  "STN",
+                      "destination":  "PRG",
+                      "city":  "Prague",
+                      "country":  "Czechia",
+                      "date":  "2026-12-30",
+                      "out":  "08:55",
+                      "back":  "20:00",
+                      "ground":  9.2,
+                      "price":  235,
+                      "airline":  "FR",
+                      "flightOut":  "1428",
+                      "minsOut":  115,
+                      "minsBack":  120,
+                      "link":  "/search/STN3012PRG30121?t=FR17986209001798631400000115STNPRG17986644001798668000000120PRGSTN_c3d4007d0966d2596ce2868b0585ae52_24827\u0026search_date=22122026\u0026expected_price_uuid=01a29d69-e68b-8030-a1a4-89a7f811df9d\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=VkiwbttMlGq9TdVnCpKRMQ\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=235"
                   },
                   {
                       "origin":  "EDI",
@@ -297,22 +329,6 @@
                       "minsOut":  80,
                       "minsBack":  80,
                       "link":  "/search/STN0301EDI03011?t=RK17989680001798972800000080STNEDI17990043001799009100000080EDISTN_4934388bdf461d818fd4c7690cbe3c07_8310\u0026search_date=16122026\u0026expected_price_uuid=01a27f5f-1816-8030-2537-a3752ea09983\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=x6K_1GxIhGpXkPlXk40gWw\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=78"
-                  },
-                  {
-                      "origin":  "BHX",
-                      "destination":  "ALC",
-                      "city":  "Alicante",
-                      "country":  "Spain",
-                      "date":  "2026-12-22",
-                      "out":  "08:10",
-                      "back":  "19:20",
-                      "ground":  8.6,
-                      "price":  73,
-                      "airline":  "FR",
-                      "flightOut":  "995",
-                      "minsOut":  155,
-                      "minsBack":  165,
-                      "link":  "/search/BHX2212ALC22121?t=FR17979270001797939900000155BHXALC17979708001797977100000165ALCBHX_9340511c33a0d567a15f16c1afb4723b_7726\u0026search_date=19122026\u0026expected_price_uuid=01a2908d-5206-8030-6f5e-0b043078919a\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=khMFP4LtWThzFXxjo9AZBQ\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=73"
                   },
                   {
                       "origin":  "LGW",
@@ -441,38 +457,6 @@
                       "minsOut":  80,
                       "minsBack":  80,
                       "link":  "/search/STN1303EDI13031?t=RK18049278001804932600000080STNEDI18049593001804964100000080EDISTN_9d0b0eddb66389f0dbffb7309324fd59_5097\u0026search_date=21122026\u0026expected_price_uuid=01a299b1-f76a-8030-2a0b-0bfae51fe0bc\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=WEU11oUyQiV9P1386GKPpw\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=48"
-                  },
-                  {
-                      "origin":  "STN",
-                      "destination":  "MIL",
-                      "city":  "Milan",
-                      "country":  "Italy",
-                      "date":  "2026-12-24",
-                      "out":  "06:25",
-                      "back":  "15:45",
-                      "ground":  7.4,
-                      "price":  151,
-                      "airline":  "FR",
-                      "flightOut":  "2759",
-                      "minsOut":  115,
-                      "minsBack":  125,
-                      "link":  "/search/STN2412MIL24121?t=FR17980935001798104000000115STNMXP17981307001798134600000125MXPSTN_03f1ac72c194f22df8197d8915269d55_16117\u0026search_date=15122026\u0026expected_price_uuid=01a27ab3-4b49-8030-add4-6889ae70086c\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=TpHanFnFec8MO3SKf3yCpA\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=151"
-                  },
-                  {
-                      "origin":  "DUB",
-                      "destination":  "EDI",
-                      "city":  "Edinburgh",
-                      "country":  "Scotland",
-                      "date":  "2027-01-16",
-                      "out":  "09:40",
-                      "back":  "17:55",
-                      "ground":  7.2,
-                      "price":  33,
-                      "airline":  "FR",
-                      "flightOut":  "818",
-                      "minsOut":  65,
-                      "minsBack":  65,
-                      "link":  "/search/DUB1601EDI16011?t=FR18000924001800096300000065DUBEDI18001221001800126000000065EDIDUB_1150c01821632eb0be2c63c22017ee92_3477\u0026search_date=20122026\u0026expected_price_uuid=01a2956b-c2da-8040-a652-1f0769696e43\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=h7UgCCiWdLUFRY-i8lN3SA\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=33"
                   },
                   {
                       "origin":  "DUB",
