@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-26T14:33:05Z",
+    "generated":  "2026-12-26T20:16:25Z",
     "currency":  "GBP",
     "minGround":  5,
     "origins":  [
@@ -24,7 +24,7 @@
                     "SNN",
                     "NOC"
                 ],
-    "count":  36,
+    "count":  37,
     "trips":  [
                   {
                       "origin":  "DUB",
@@ -51,12 +51,12 @@
                       "out":  "05:20",
                       "back":  "20:20",
                       "ground":  12.8,
-                      "price":  90,
+                      "price":  89,
                       "airline":  "FR",
                       "flightOut":  "5418",
                       "minsOut":  135,
                       "minsBack":  140,
-                      "link":  "/search/DUB1804BER18041?t=FR18080292001808040900000135DUBBER18080868001808091600000140BERDUB_bc7e59172ac79a81e09f37c49f37fec1_9398\u0026search_date=25122026\u0026expected_price_uuid=01a2ae45-e64d-8030-a7a2-c5159a5fe6dd\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=lDG1wKoSSq67s5ZwfLX5-A\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=90"
+                      "link":  "/search/DUB1804BER18041?t=FR18080292001808040900000135DUBBER18080868001808091600000140BERDUB_bc7e59172ac79a81e09f37c49f37fec1_9369\u0026search_date=26122026\u0026expected_price_uuid=01a2b36d-f9d9-8030-28bf-ba9f4a682dff\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=lDG1wKoSSq67s5ZwfLX5-A\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=89"
                   },
                   {
                       "origin":  "STN",
@@ -169,6 +169,22 @@
                       "minsOut":  115,
                       "minsBack":  125,
                       "link":  "/search/STN0101MIL01011?t=FR17987913001798801800000115STNBGY17988429001798846800000125MXPSTN_4516bec6a808c0c17536800f7dabd6b2_13467\u0026search_date=25122026\u0026expected_price_uuid=01a2aad6-89f5-8031-651d-e1e6a81d25d8\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=NMxiGOzrF5WDpIKE7b7s7g\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=128"
+                  },
+                  {
+                      "origin":  "STN",
+                      "destination":  "SOF",
+                      "city":  "Sofia",
+                      "country":  "Bulgaria",
+                      "date":  "2027-01-08",
+                      "out":  "06:00",
+                      "back":  "20:25",
+                      "ground":  11.3,
+                      "price":  140,
+                      "airline":  "FR",
+                      "flightOut":  "1730",
+                      "minsOut":  185,
+                      "minsBack":  200,
+                      "link":  "/search/STN0801SOF08011?t=FR17993880001799406300000185STNSOF17994471001799451900000200SOFSTN_d1e28c4c71fe4a661a9ed238d2250d40_14644\u0026search_date=26122026\u0026expected_price_uuid=01a2b3e7-4197-8031-253d-11a7f52c89a9\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=uC0vP5d3kK0e_9lHOZljLA\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=140"
                   },
                   {
                       "origin":  "STN",
