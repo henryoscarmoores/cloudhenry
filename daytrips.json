@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-30T01:49:09Z",
+    "generated":  "2026-12-30T16:11:24Z",
     "currency":  "GBP",
     "minGround":  5,
     "origins":  [
@@ -24,7 +24,7 @@
                     "SNN",
                     "NOC"
                 ],
-    "count":  32,
+    "count":  35,
     "trips":  [
                   {
                       "origin":  "DUB",
@@ -73,6 +73,22 @@
                       "minsOut":  60,
                       "minsBack":  60,
                       "link":  "/search/DUB0301LBA03011?t=FR17989557001798959300000060DUBLBA17990085001799012100000060LBADUB_8ec01fb562cd84bd94c461d2c86da276_6568\u0026search_date=26122026\u0026expected_price_uuid=01a2b4c6-d524-8030-a1ed-d167ccb488b9\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=mHBmQyEV7NV2gR4U3YjktA\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=63"
+                  },
+                  {
+                      "origin":  "NCL",
+                      "destination":  "DUB",
+                      "city":  "Dublin",
+                      "country":  "Ireland",
+                      "date":  "2027-01-04",
+                      "out":  "07:00",
+                      "back":  "21:20",
+                      "ground":  13.2,
+                      "price":  90,
+                      "airline":  "FR",
+                      "flightOut":  "17",
+                      "minsOut":  65,
+                      "minsBack":  70,
+                      "link":  "/search/NCL0401DUB04011?t=FR17990460001799049900000065NCLDUB17990976001799101800000070DUBNCL_35c8b0f9259442cc94920941ef65b025_9430\u0026search_date=30122026\u0026expected_price_uuid=01a2c679-f908-8030-6f23-d872d2ce9762\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=SPKPTRihupj5qe0ynNiNKQ\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=90"
                   },
                   {
                       "origin":  "STN",
@@ -137,22 +153,6 @@
                       "minsOut":  120,
                       "minsBack":  120,
                       "link":  "/search/STN0701TRN07011?t=FR17993049001799315700000120STNTRN17993607001799364300000120TRNSTN_e74712862b71dea8157df46f64ed7266_3762\u0026search_date=27122026\u0026expected_price_uuid=01a2b655-dcbe-8031-613f-03b9db11fc6e\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=aTyRdqQqbDGTs2HxVM6oiQ\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=36"
-                  },
-                  {
-                      "origin":  "STN",
-                      "destination":  "TRN",
-                      "city":  "Turin",
-                      "country":  "Italy",
-                      "date":  "2026-12-30",
-                      "out":  "06:00",
-                      "back":  "20:20",
-                      "ground":  12.3,
-                      "price":  146,
-                      "airline":  "FR",
-                      "flightOut":  "5358",
-                      "minsOut":  120,
-                      "minsBack":  120,
-                      "link":  "/search/STN3012TRN30121?t=FR17986104001798621200000120STNTRN17986656001798669200000120TRNSTN_815270507a6af58826c6090e07b38293_15419\u0026search_date=23122026\u0026expected_price_uuid=01a2a26a-f217-8031-69f0-a21a731a075a\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=uIJOR4wm0In6eyKkDhRFOg\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=146"
                   },
                   {
                       "origin":  "MAN",
@@ -339,12 +339,12 @@
                       "out":  "07:55",
                       "back":  "19:25",
                       "ground":  10.1,
-                      "price":  31,
+                      "price":  34,
                       "airline":  "FR",
                       "flightOut":  "908",
                       "minsOut":  85,
                       "minsBack":  80,
-                      "link":  "/search/ORK0802LON08021?t=FR18020733001802078400000085ORKSTN18021147001802119500000080LTNORK_008ff1b5a1abc46b4eff9f3adc759791_3264\u0026search_date=29122026\u0026expected_price_uuid=01a2c430-30f0-8030-ae54-b4177f21798d\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=bjV7veHoRXQkXmoZwSq4zg\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=31"
+                      "link":  "/search/ORK0802LON08021?t=FR18020733001802078400000085ORKSTN18021147001802119500000080LTNORK_008ff1b5a1abc46b4eff9f3adc759791_3590\u0026search_date=30122026\u0026expected_price_uuid=01a2c6c8-e43e-8030-ab09-d3d512b29f46\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=bjV7veHoRXQkXmoZwSq4zg\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=34"
                   },
                   {
                       "origin":  "STN",
@@ -361,6 +361,54 @@
                       "minsOut":  135,
                       "minsBack":  150,
                       "link":  "/search/STN3112WAW31121?t=FR17987085001798720200000135STNWMI17987541001798759500000150WMISTN_baaeed710a55fc542b66bc143efebea0_19705\u0026search_date=29122026\u0026expected_price_uuid=01a2c377-3566-8030-a6e4-3354b13ed831\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=nqNyf9Ox7e0aNymNzT-sVA\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=189"
+                  },
+                  {
+                      "origin":  "NCL",
+                      "destination":  "DUB",
+                      "city":  "Dublin",
+                      "country":  "Ireland",
+                      "date":  "2027-01-01",
+                      "out":  "06:00",
+                      "back":  "16:25",
+                      "ground":  9.3,
+                      "price":  73,
+                      "airline":  "FR",
+                      "flightOut":  "17",
+                      "minsOut":  65,
+                      "minsBack":  70,
+                      "link":  "/search/NCL0101DUB01011?t=FR17987832001798787100000065NCLDUB17988207001798824900000070DUBNCL_4f69f35be431c1b899d7928d135c4ada_7626\u0026search_date=30122026\u0026expected_price_uuid=01a2c67a-3a9e-8030-6556-e3fefc633be2\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=v4H9rbk8ywp4vmRN8WyWEg\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=73"
+                  },
+                  {
+                      "origin":  "SNN",
+                      "destination":  "LON",
+                      "city":  "London",
+                      "country":  "England",
+                      "date":  "2027-02-12",
+                      "out":  "10:25",
+                      "back":  "21:05",
+                      "ground":  9.2,
+                      "price":  64,
+                      "airline":  "FR",
+                      "flightOut":  "108",
+                      "minsOut":  90,
+                      "minsBack":  90,
+                      "link":  "/search/SNN1202LON12021?t=FR18024279001802433300000090SNNSTN18024663001802471700000090STNSNN_2605a63d350d1b0541296cb2b56d7613_6623\u0026search_date=30122026\u0026expected_price_uuid=01a2c5a2-dce9-8030-2681-8548be1df7ae\u0026static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=puEtsQbXYM61ASrJ4-YuvQ\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=64"
+                  },
+                  {
+                      "origin":  "NCL",
+                      "destination":  "DUB",
+                      "city":  "Dublin",
+                      "country":  "Ireland",
+                      "date":  "2027-01-02",
+                      "out":  "06:15",
+                      "back":  "15:30",
+                      "ground":  8.2,
+                      "price":  147,
+                      "airline":  "FR",
+                      "flightOut":  "17",
+                      "minsOut":  65,
+                      "minsBack":  70,
+                      "link":  "/search/NCL0201DUB02011?t=FR17988705001798874400000065NCLDUB17989038001798908000000070DUBNCL_206803aeb00145933896473d3f93cd04_15333\u0026search_date=30122026\u0026expected_price_uuid=01a2c67a-2cf0-8030-e9ed-822e0d9bd0c4\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=f-XTQ8ojgFcgjJm3y73rOw\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=147"
                   },
                   {
                       "origin":  "STN",
@@ -507,22 +555,6 @@
                       "link":  "/search/STN1101BCN11011?t=FR17996592001799670600000130STNBCN17996907001799695800000145BCNSTN_f93ac3ce67d4341e7f7f665f6bd285b2_5604\u0026search_date=29122026\u0026expected_price_uuid=01a2c14d-960a-8030-64dc-9ad8567b6c3d\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=DdXHxlOQ-f3emC5AGKGdMw\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=54"
                   },
                   {
-                      "origin":  "STN",
-                      "destination":  "KRK",
-                      "city":  "Kraków",
-                      "country":  "Poland",
-                      "date":  "2027-02-15",
-                      "out":  "05:55",
-                      "back":  "13:30",
-                      "ground":  5.2,
-                      "price":  130,
-                      "airline":  "FR",
-                      "flightOut":  "2432",
-                      "minsOut":  140,
-                      "minsBack":  150,
-                      "link":  "/search/STN1502KRK15021?t=FR18026709001802682900000140STNKRK18027018001802707200000150KRKSTN_ae24aeb97d24a4a1520ec6953d93343b_13661\u0026search_date=26122026\u0026expected_price_uuid=01a2b407-6a3e-8030-afc7-76a9759966a0\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=UOVPykDReGFPBOBmbJPVqg\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=130"
-                  },
-                  {
                       "origin":  "DUB",
                       "destination":  "BCN",
                       "city":  "Barcelona",
@@ -537,6 +569,22 @@
                       "minsOut":  150,
                       "minsBack":  165,
                       "link":  "/search/DUB1101BCN11011?t=FR17996562001799668800000150DUBBCN17996877001799694000000165BCNDUB_d24960032f9a6bdf57dd14db6896a1fd_13566\u0026search_date=26122026\u0026expected_price_uuid=01a2b258-00c6-8031-61a4-0a7cadd6a445\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=479r4NR33zre9QewVf2gcQ\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=130"
+                  },
+                  {
+                      "origin":  "STN",
+                      "destination":  "KRK",
+                      "city":  "Kraków",
+                      "country":  "Poland",
+                      "date":  "2027-02-15",
+                      "out":  "05:55",
+                      "back":  "13:30",
+                      "ground":  5.2,
+                      "price":  130,
+                      "airline":  "FR",
+                      "flightOut":  "2432",
+                      "minsOut":  140,
+                      "minsBack":  150,
+                      "link":  "/search/STN1502KRK15021?t=FR18026709001802682900000140STNKRK18027018001802707200000150KRKSTN_ae24aeb97d24a4a1520ec6953d93343b_13661\u0026search_date=26122026\u0026expected_price_uuid=01a2b407-6a3e-8030-afc7-76a9759966a0\u0026static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0\u0026itinerary_key=UOVPykDReGFPBOBmbJPVqg\u0026origin_airports=0\u0026destination_airports=1\u0026expected_price_source=share\u0026expected_price_currency=gbp\u0026expected_price=130"
                   }
               ]
 }
